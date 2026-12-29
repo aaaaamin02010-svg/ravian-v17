@@ -1,0 +1,127 @@
+{
+  "cases": {
+    "A": {
+      "split": "fit",
+      "clip": "synthetic-A",
+      "checks": {
+        "wrist": {
+          "metric": "trajectory",
+          "ref": [
+            [
+              0,
+              0
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "limit": 2
+        },
+        "release": {
+          "metric": "event",
+          "ref": 12,
+          "limit": 0
+        },
+        "sole": {
+          "metric": "plant",
+          "ref": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "limit": 0.02
+        }
+      }
+    },
+    "B": {
+      "split": "check",
+      "clip": "synthetic-B",
+      "checks": {
+        "wrist": {
+          "metric": "trajectory",
+          "ref": [
+            [
+              0,
+              0
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "limit": 2
+        },
+        "release": {
+          "metric": "event",
+          "ref": 12,
+          "limit": 0
+        },
+        "sole": {
+          "metric": "plant",
+          "ref": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "limit": 0.02
+        }
+      }
+    },
+    "C": {
+      "split": "holdout",
+      "clip": "synthetic-C",
+      "checks": {
+        "wrist": {
+          "metric": "trajectory",
+          "ref": [
+            [
+              0,
+              0
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "limit": 2
+        },
+        "release": {
+          "metric": "event",
+          "ref": 12,
+          "limit": 0
+        },
+        "sole": {
+          "metric": "plant",
+          "ref": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "limit": 0.02
+        }
+      }
+    }
+  }
+}
